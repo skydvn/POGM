@@ -1,0 +1,12 @@
+numpy
+imageio
+gdown
+tqdm
+backpack
+parameterized
+Pillow
+wilds
+wandb
+tensorboard
+
+#test

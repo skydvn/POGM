@@ -1,0 +1,9 @@
+__pycache__
+domainbed/facebook.py
+
+domainbed/data/*
+train_output/*
+wandb/*
+collect_wandb/*
+
+.env
